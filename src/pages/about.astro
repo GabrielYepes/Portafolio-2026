@@ -1,11 +1,36 @@
+---
+const pageTitle = "Sobre Mí";
+import '../styles/global.css';
+---
+<meta charset="UTF-8" />
+<html lang="en">
 <a href="/">Home</a>
-<a href="/about/">About</a>
+<a href="/about/">Sobre Mí</a>
+<a href="/proyects/">Proyectos</a>
+<a href="/">Diseño Gráfico</a>
+<a href="/">3D y Animación</a>
+<a href="/">Código Creativo</a>
+<a href="/">Escríbeme</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{pageTitle}</title>
+    <style>
+      h1 {
+        color: rgb(0, 51, 255);
+        font-size: 4rem;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/blog/">Blog</a>
+    <h1>{pageTitle}</h1>
+    <h2>... and my new Astro site!</h2>
 
-<body>
-  <h1>About Me</h1>
-  <h2>... and my new Astro site!</h2>
+    <p>I am working through Astro's introductory tutorial. This is the second page on my website, and it's the first one I built myself!</p>
 
-  <p>I am working through Astro's introductory tutorial. This is the second page on my website, and it's the first one I built myself!</p>
-
-  <p>This site will update as I complete more of the tutorial, so keep checking back and see how my journey is going!</p>
-</body>
+    <p>This site will update as I complete more of the tutorial, so keep checking back and see how my journey is going!</p>
+  </body>
+</html>
